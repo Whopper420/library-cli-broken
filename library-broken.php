@@ -19,6 +19,9 @@ $books = [
     ],
 ];
 
+// require_once('Book.php');
+// $books = new Books($id, $books['title'], $books['author'], $books['status']);
+
 function addBook(&$books) {
     $title = readline("Enter title: ");
     $author = readline("Enter author: ");
