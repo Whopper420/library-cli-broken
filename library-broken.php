@@ -43,7 +43,17 @@ function displayall($books) {
 
 function setstatus(&$books) {
     $id = readline("Enter book ID you want to change status: ");
-    $status = readline("set the status of the book: ");
+    echo "1 - avalable\n";
+    echo "2 - not avalable\n\n";
+    $c = readline();
+    switch ($c) {
+        case 1:
+            $status = "avalable";
+            break;
+        case 2:
+            $status = "not avalable";
+            break;
+    }
     $books[$id]['status'] = $status;
 }
 
