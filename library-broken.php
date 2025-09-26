@@ -31,6 +31,12 @@ function displayBook($id, $book) {
     echo "ID: {$id} // Title: ". $book['title'] . " // Author: " . $book['author']. "\n\n";
 }
 
+function displayall($books) {
+    foreach ($books as $id => $book) {
+                displayBook($id, $book);
+            }
+}
+
 
 echo "\n\nWelcome to the Library\n";
 
@@ -45,15 +51,11 @@ do {
 
     switch ($choice) {
         case 1:
-            foreach ($books as $id => $book) {
-                displayBook($id, $book);
-            }
-
+            displayall($books);
             break;
         case 2:
             $id = readline("Enter book id: ");
             displayBook($id, $books[$id]);
-
             break;
         case 3:
             addBook($books);
